@@ -3,59 +3,113 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f9fc">
-  <title>Minnn · 应用统计与 AI 实践</title>
-  <meta name="description" content="西安交通大学应用统计专业硕士 Minnn 的个人主页：关注方向、LangChain / RAG 学习资料、Agent 工具实践与公开学习记录。">
+  <meta name="theme-color" content="#fcfaf5">
+  <title>Minnn · 项目与学习专栏</title>
+  <meta name="description" content="我是 Minnn，在西安交通大学读应用统计硕士。这里收录了我做的 AI 工具、交互式电子书和学习笔记。">
   <link rel="canonical" href="https://lsh33lxm.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:title" content="Minnn · 应用统计与 AI 实践">
-  <meta property="og:description" content="西安交通大学应用统计专业硕士 Minnn 的个人主页：关注方向、LangChain / RAG 学习资料、Agent 工具实践与公开学习记录。">
+  <meta property="og:title" content="Minnn · 项目与学习专栏">
+  <meta property="og:description" content="我是 Minnn，在西安交通大学读应用统计硕士。这里收录了我做的 AI 工具、交互式电子书和学习笔记。">
   <meta property="og:url" content="https://lsh33lxm.github.io/">
   <meta property="og:image" content="https://lsh33lxm.github.io/assets/share.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Minnn · 应用统计与 AI 实践">
+  <meta property="og:image:alt" content="Minnn · 项目与学习专栏">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Minnn · 应用统计与 AI 实践">
-  <meta name="twitter:description" content="西安交通大学应用统计专业硕士 Minnn 的个人主页：关注方向、LangChain / RAG 学习资料、Agent 工具实践与公开学习记录。">
+  <meta name="twitter:title" content="Minnn · 项目与学习专栏">
+  <meta name="twitter:description" content="我是 Minnn，在西安交通大学读应用统计硕士。这里收录了我做的 AI 工具、交互式电子书和学习笔记。">
   <meta name="twitter:image" content="https://lsh33lxm.github.io/assets/share.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","dateModified":"2026-10-14","url":"https://lsh33lxm.github.io/","mainEntity":{"@type":"Person","name":"Minnn","description":"西安交通大学 · 应用统计专业硕士","sameAs":["https://github.com/lsh33lxm","https://www.xiaohongshu.com/user/profile/60e3b7520000000001001c21?tab=note"]}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","dateModified":"2026-12-17","url":"https://lsh33lxm.github.io/","mainEntity":{"@type":"Person","name":"Minnn","description":"西安交通大学 · 应用统计硕士在读","sameAs":["https://github.com/lsh33lxm","https://www.xiaohongshu.com/user/profile/60e3b7520000000001001c21?tab=note"]}}</script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">跳到正文</a>
   <header class="site-header">
-    <nav class="container" aria-label="主导航"><a href="#about">关于</a><a href="#interests">关注方向</a><a href="#writing">文章</a><a href="#work">项目</a></nav>
+    <div class="container bar">
+      <a class="brand" href="#top"><img src="assets/favicon.svg" width="36" height="36" alt="">Minnn</a>
+      <nav aria-label="主导航"><a href="#top" aria-current="page">首页</a><a href="#work">项目</a><a href="books/index.html">学习专栏</a><a href="#writing">笔记</a></nav>
+      <button class="theme" type="button" aria-label="深色模式" aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path class="moon" d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/>
+          <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+        </svg>
+      </button>
+    </div>
   </header>
   <main id="main" class="container" tabindex="-1">
-    <section id="about" class="about" aria-labelledby="profile-name">
-      <header class="profile-header">
-        <h1 id="profile-name">Minnn</h1>
-        <p class="identity">西安交通大学 · 应用统计专业硕士</p>
-      </header>
-      <div class="intro-body has-photo">
-        <div class="biography"><p>我是 Minnn，西安交通大学应用统计专业硕士。我关注统计方法、数据分析与 AI 工具实践，正在学习如何将方法和工具用于具体问题。</p>
-<p>目前的公开实践包括 LangChain / RAG 教程整理与复现、B 站视频转 Agent Runbook 工具，以及 AI 编程终端工作台 BulletFarm。相关项目与学习资料的来源、实现范围见下方链接。</p>
-<p>我将学习资料、配置步骤与运行过程整理成可回看的记录。欢迎通过 GitHub 或小红书交流统计学习与工具实践。</p></div>
-        <aside class="profile" aria-label="头像与联系入口"><figure><img src="assets/avatar.png" width="460" height="460" alt="Minnn 的公开 GitHub 头像（人物拼贴图，非本人照片）" decoding="async"><figcaption>GitHub 头像</figcaption></figure><div class="contact-links"><a href="https://github.com/lsh33lxm">GitHub</a><a href="https://www.xiaohongshu.com/user/profile/60e3b7520000000001001c21?tab=note">小红书</a></div></aside>
+    <section id="about" class="about has-photo" aria-labelledby="profile-name">
+  <div>
+    <h1 id="profile-name"><span lang="en">Hi, I’m </span><em>Minnn</em>.</h1>
+    <p class="identity"><svg viewBox="0 0 24 24" aria-hidden="true" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6m4-2v7"/></svg>西安交通大学 · 应用统计硕士在读</p>
+    <div class="biography"><p>我做 AI 工具，也研究怎么评测 Agent。为了能从几百个健身视频里找回一句动作讲解，我做了训典。</p><p>平时喜欢把复杂的技术流程画成可以点开、一步步看的交互图。</p></div>
+    <div class="contact-links">
+      <a class="button" href="https://github.com/lsh33lxm"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .6A11.7 11.7 0 0 0 8.3 23.4c.6.1.8-.2.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.5.1-3.2 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0C17.4 4.7 18.4 5 18.4 5c.7 1.7.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.5-2.7 5.5-5.4 5.8.5.4.8 1.1.8 2.2v3.4c0 .4.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"/></svg>GitHub</a>
+      <a class="button secondary" href="https://www.xiaohongshu.com/user/profile/60e3b7520000000001001c21?tab=note">小红书 ↗</a>
+    </div>
+  </div>
+  <div class="profile"><img src="assets/desk.svg" width="520" height="360" alt="一只趴在复古电脑上打盹的橘猫"></div>
+</section>
+<section id="work" class="section"><div class="section-head"><h2><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 7V5a2 2 0 0 1 2-2h5l3 4h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h9"/></svg>精选项目</h2><a href="https://github.com/lsh33lxm?tab=repositories">全部仓库 ↗</a></div><div class="project-list"><article class="project">
+  <a href="https://fitness.maxminnn.cn/">
+    <div class="shot"><img width="720" height="450" src="assets/fitness.webp" alt="训典首页的力量训练插画和动作库入口"></div>
+    <h3>训典<span>健身视频知识库</span><b aria-hidden="true">↗</b></h3>
+    <p>输入训练问题，搜索视频里的相关讲解，直接跳到教练示范动作的那一刻。</p>
+  </a>
+</article>
+<article class="project">
+  <a href="https://github.com/lsh33lxm/career_agent_harness">
+    <div class="shot"><img width="720" height="450" src="assets/career.webp" alt="观复的今日任务、待确认事项和本周回顾"></div>
+    <h3>观复<span>求职工作台</span><b aria-hidden="true">↗</b></h3>
+    <p>对照岗位要求整理项目证据，逐条审核简历修改，保留每一版。</p>
+  </a>
+</article>
+<article class="project">
+  <a href="https://github.com/lsh33lxm/BulletFarm">
+    <div class="shot"><img width="720" height="450" src="assets/usage.webp" alt="BulletFarm 的用量趋势与模型费用明细"></div>
+    <h3>BulletFarm<span>AI 编程终端</span><b aria-hidden="true">↗</b></h3>
+    <p>在一个窗口里同时运行 Claude Code、Codex 等编程工具，按模型查看用量和费用。</p>
+  </a>
+</article></div><details class="more"><summary>更多项目（3）</summary><p><a href="https://github.com/lsh33lxm/bilibili-video-to-agent-runbook">Bilibili → Agent Runbook ↗</a> 把视频教程整理成 Agent 可执行的步骤</p><p><a href="https://github.com/lsh33lxm/Langchain">LangChain / RAG ↗</a> 按学习顺序整理的教程与 Notebook</p><p><a href="https://github.com/lsh33lxm/agent-desk">Agent Desk ↗</a> 从飞书向本地 Codex 派单并接收结果</p></details></section>
+<section id="library" class="section"><div class="section-head"><h2><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>学习专栏</h2><a href="books/index.html">全部电子书 →</a></div><div class="books"><article class="book">
+      <a class="cover" href="https://lsh33lxm.github.io/minnn-learning-notes/" aria-label="阅读Claude Code 源码走读"><img src="assets/claude.svg" width="150" height="200" alt=""></a>
+      <div><small>Agent 工程 · 10 章</small>
+      <h3><a href="https://lsh33lxm.github.io/minnn-learning-notes/">Claude Code 源码走读</a></h3>
+      <p>输入一条指令后，Claude Code 怎样挑选工具、请求权限、记住上次的对话？沿着请求流程，点开对应的源码。</p>
+      <div class="book-actions"><a href="https://lsh33lxm.github.io/minnn-learning-notes/">开始阅读 →</a></div>
       </div>
-    </section>
-    <section id="interests" class="section" aria-labelledby="interests-title"><h2 id="interests-title">关注方向<span class="heading-en" lang="en">Interests</span></h2><ul class="interests"><li><strong>统计与数据</strong>：关注方法的假设、结果的解释，以及不确定性如何影响判断。</li>
-<li><strong>检索与 Agent</strong>：从教程复现出发，理解 RAG 与 Agent 工作流如何落到具体问题。</li>
-<li><strong>可复现的学习</strong>：保留资料来源、配置步骤与运行输出，让笔记能被再次使用。</li></ul></section>
+    </article><article class="book">
+      <a class="cover" href="books/network/index.html" aria-label="阅读计算机网络交互全解"><img src="assets/network.svg" width="150" height="200" alt=""></a>
+      <div><small>计算机基础 · 7 章</small>
+      <h3><a href="books/network/index.html">计算机网络交互全解</a></h3>
+      <p>在浏览器里输入一个网址，数据包会经过哪里？跟随一次请求，逐步拆开 DNS 查询、TCP 握手和 HTTPS 连接。</p>
+      <div class="book-actions"><a href="books/network/index.html">开始阅读 →</a></div>
+      </div>
+    </article></div></section>
 
-    <section id="writing" class="section" aria-labelledby="writing-title"><h2 id="writing-title">最新文章<span class="heading-en" lang="en">Latest Posts</span></h2><p class="section-note">公开资料库中的学习记录与归档材料，按日期列出；日期来自文件名和目录。</p><ul class="dated-list writing-list"><li class="dated-item"><time datetime="2026-05-03">2026-05-03</time><div class="dated-content"><a href="https://github.com/lsh33lxm/minnn-learning-notes/blob/main/notes/ai/2026-05-03/2026.5.3%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%95%99%E7%A8%8B%E4%B8%8D%E6%98%AF%E7%BB%99%E4%BA%BA%E7%9C%8B%E7%9A%84%EF%BC%8C%E8%80%8C%E6%98%AF%E7%BB%99Agent%E6%89%A7%E8%A1%8C%E7%9A%84.pdf">未来的教程不是给人看的，而是给 Agent 执行的</a><span class="category">AI 实践 · PDF</span></div></li>
-<li class="dated-item"><time datetime="2026-03-01">2026-03-01</time><div class="dated-content"><a href="https://github.com/lsh33lxm/minnn-learning-notes/blob/main/notes/ai/2026-03-01/2026.3.1%20codex%E4%B8%8Eclaude%20code%E5%AE%89%E8%A3%85%E9%85%8D%E7%BD%AE%E5%85%A8%E6%B5%81%E7%A8%8B.pdf">Codex 与 Claude Code 安装配置全流程</a><span class="category">工具配置 · PDF</span></div></li>
-<li class="dated-item"><time datetime="2026-02-22">2026-02-22</time><div class="dated-content"><a href="https://github.com/lsh33lxm/minnn-learning-notes/blob/main/notes/ai/2026-02-22/2026.2.22.%E4%BB%8E0%E5%88%B01%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE.pdf">从 0 到 1 深度学习环境配置</a><span class="category">学习记录 · PDF</span></div></li></ul><p class="writing-links"><a href="https://github.com/lsh33lxm/minnn-learning-notes">学习资料库</a> · <a href="https://www.xiaohongshu.com/user/profile/60e3b7520000000001001c21?tab=note">小红书主页</a></p></section>
-    <section id="work" class="section" aria-labelledby="work-title"><h2 id="work-title">精选项目<span class="heading-en" lang="en">Selected Projects</span></h2><div class="project-list"><article class="project"><h3><a href="https://github.com/lsh33lxm/bilibili-video-to-agent-runbook">Bilibili → Agent Runbook</a></h3><p class="project-description">看完教程之后，如何把操作过程交给 Agent？这个本地工具串起视频下载、压缩和多模态解析，输出 Runbook、Codex Prompt 与 Hermes Agent Runbook。</p><p class="project-meta">工具项目</p><p class="project-contribution">公开实现：本地网页配置、连接测试、任务进度与日志、Markdown 预览及下载。模型输出仍需要人工核对。</p><div class="project-links"><a href="https://github.com/lsh33lxm/bilibili-video-to-agent-runbook">Code</a><a href="https://github.com/lsh33lxm/bilibili-video-to-agent-runbook/blob/main/README.md">Readme</a></div></article>
-<article class="project"><h3><a href="https://github.com/lsh33lxm/Langchain">LangChain / RAG</a></h3><p class="project-description">分散在不同教程里的示例不容易对照学习。这个仓库按来源整理三套资料，保留可逐步运行的 Notebook，以及已有输出的对照版本。</p><p class="project-meta">资料整理 · 教程复现</p><p class="project-contribution">整理范围：教程来源、主 Notebook 依赖和学习顺序。示例来自公开教程，来源见仓库 README。</p><div class="project-links"><a href="https://github.com/lsh33lxm/Langchain">Code</a><a href="https://github.com/lsh33lxm/Langchain/blob/main/README.md">Readme</a></div></article>
-<article class="project"><h3><a href="https://github.com/lsh33lxm/BulletFarm">BulletFarm</a></h3><p class="project-description">同时使用多个 AI 编程终端时，窗口与配置容易散落。BulletFarm 将 Agent 终端、工作区、供应商配置和用量看板放到一个桌面应用里。</p><p class="project-meta">工具项目</p><p class="project-contribution">公开实现：多终端管理、工作区持久化、配置切换，以及 Skills / Prompts / MCP 的集中管理。当前以 Windows 为主。</p><div class="project-links"><a href="https://github.com/lsh33lxm/BulletFarm">Code</a><a href="https://github.com/lsh33lxm/BulletFarm/blob/main/README.md">Readme</a></div></article>
-<article class="project"><h3><a href="https://github.com/lsh33lxm/minnn-learning-notes">minnn-learning-notes</a></h3><p class="project-description">把工具配置与 AI 学习过程按日期存下来。资料库包含安装配置、Skills、Hooks 等主题的 PDF 与配套脚本，方便回看具体步骤。</p><p class="project-meta">学习记录 · 资料归档</p><p class="project-contribution">归档范围：日期目录、PDF 学习材料与部分工具脚本。各材料的原创或整理属性需逐项确认，不将整个资料库视作原创成果。</p><div class="project-links"><a href="https://github.com/lsh33lxm/minnn-learning-notes">Code</a></div></article></div><p class="all-repos"><a href="https://github.com/lsh33lxm?tab=repositories">全部公开仓库</a></p></section>
+<section id="writing" class="section"><div class="section-head"><h2><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M14 4H5q-2 0-2 2v13q0 2 2 2h13q2 0 2-2v-8M9 15l1-4 9-9 3 3-9 9z"/></svg>学习笔记</h2><a href="https://github.com/lsh33lxm/minnn-learning-notes">笔记仓库 ↗</a></div><ul class="writing-list"><li><a href="https://github.com/lsh33lxm/minnn-learning-notes/blob/main/notes/ai/2026-05-03/2026.5.3%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%95%99%E7%A8%8B%E4%B8%8D%E6%98%AF%E7%BB%99%E4%BA%BA%E7%9C%8B%E7%9A%84%EF%BC%8C%E8%80%8C%E6%98%AF%E7%BB%99Agent%E6%89%A7%E8%A1%8C%E7%9A%84.pdf"><time datetime="2026-05-03">2026-05-03</time><span>未来的教程不是给人看的，而是给 Agent 执行的</span><small>AI 实践 · PDF ↗</small></a></li>
+<li><a href="https://github.com/lsh33lxm/minnn-learning-notes/blob/main/notes/ai/2026-03-01/2026.3.1%20codex%E4%B8%8Eclaude%20code%E5%AE%89%E8%A3%85%E9%85%8D%E7%BD%AE%E5%85%A8%E6%B5%81%E7%A8%8B.pdf"><time datetime="2026-03-01">2026-03-01</time><span>Codex 与 Claude Code 安装配置全流程</span><small>工具配置 · PDF ↗</small></a></li>
+<li><a href="https://github.com/lsh33lxm/minnn-learning-notes/blob/main/notes/ai/2026-02-22/2026.2.22.%E4%BB%8E0%E5%88%B01%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE.pdf"><time datetime="2026-02-22">2026-02-22</time><span>从 0 到 1 深度学习环境配置</span><small>学习记录 · PDF ↗</small></a></li></ul></section>
+
   </main>
   <footer class="site-footer">
-    <div class="container"><p>© 2026 Minnn · 更新于 <time datetime="2026-10-14">2026-10-14</time></p><a href="#top">回到顶部</a></div>
+    <div class="container"><span>© 2026 Minnn</span><a href="#top">回到顶部 ↑</a></div>
   </footer>
+  <script>
+    (() => {
+    const theme = document.querySelector('.theme');
+    function setTheme(dark) {
+      document.documentElement.classList.toggle('dark', dark);
+      theme.setAttribute('aria-pressed', String(dark));
+    }
+    theme.hidden = false;
+    try { setTheme(localStorage.getItem('minnn-theme') === 'dark'); } catch {}
+    theme.onclick = () => {
+      setTheme(!document.documentElement.classList.contains('dark'));
+      try { localStorage.setItem('minnn-theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); } catch {}
+    };
+    })();
+  </script>
 </body>
 </html>

@@ -25,7 +25,7 @@ async function main() {
       const response = await page.goto(base, { waitUntil: 'networkidle' });
       assert.equal(response.status(), 200);
       assert.equal(await page.locator('h1').count(), 1);
-      assert.equal(await page.locator('h1').textContent(), content.profile.name);
+      assert.equal(await page.locator('h1 em').textContent(), content.profile.name);
       assert.equal(await page.locator('article.project').count(), projectCount);
       assert(await overflowCheck(page), `${width}px 页面横向溢出`);
       assert.equal(await page.locator('#updates').count(), content.updates.length ? 1 : 0);
@@ -39,6 +39,16 @@ async function main() {
       await page.screenshot({ path: path.join(out,`after-${width}.png`) });
       results.push({ width, overflow: false, clipping: false, anchors: 'passed' });
     }
+    for (const width of [320,390,768,1440]) {
+      await page.setViewportSize({width,height:900});
+      await page.goto(base+'books/');
+      assert.equal(await page.locator('.book').count(),content.books.length);
+      await page.locator('details').evaluateAll(items=>items.forEach(item=>item.open=true));
+      assert(await overflowCheck(page));
+      assert.equal(await page.locator('ol a').count(),content.books.reduce((sum,b)=>sum+b.chapters.length,0));
+    }
+    await page.goto(base+'books/network/');
+    for (const link of await page.locator('[data-nav-ch]').all()) assert.equal(await page.locator(await link.getAttribute('href')).count(),1);
     await page.goto(base);
     await page.keyboard.press('Tab');
     assert.equal(await page.locator(':focus').textContent(), '跳到正文');
@@ -70,7 +80,7 @@ async function main() {
     // 独立数据夹具：不修改正式内容，输出只写到被 Git 忽略的 artifacts。
     const fixtures = [
       ['no-photo', d=>{ d.profile.photo=null; }],
-      ['empty-sections', d=>{ d.profile.photo=null; d.interests=[]; d.updates=[]; d.projects=[]; d.writing.items=[]; d.writing.xiaohongshuItems=[]; }],
+      ['empty-sections', d=>{ d.profile.photo=null; d.books=[]; d.updates=[]; d.projects=[]; d.writing.items=[]; d.writing.xiaohongshuItems=[]; }],
       ['long-content', d=>{ d.projects[0].name='LongProjectName'.repeat(12); d.projects[0].description+=' https://github.com/'+ 'long-path-'.repeat(30); d.writing.items[0].title='长文章标题与统计学习记录'.repeat(10); d.writing.items[0].date=null; }]
     ];
     for (const [name, mutate] of fixtures) {

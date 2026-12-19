@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 240">
+  <rect width="180" height="240" fill="#254e74"/>
+  <path d="M0 0h9v240H0z" opacity=".17"/><path d="M11 0v240" stroke="#fff" opacity=".3"/>
+  <g fill="#fff5d9" font-family="Arial,Microsoft YaHei,sans-serif">
+    <text x="24" y="29" font-size="8" letter-spacing="1.6">MINNN / VOL. 02</text>
+    <text x="23" y="63" font-size="22" font-weight="700">计算机网络</text>
+    <text x="24" y="85" font-size="15" font-weight="600" letter-spacing="1.6">交互全解</text>
+    <g fill="none" stroke="#aee3ff" stroke-width="1.4">
+    <ellipse cx="98" cy="164" rx="9" ry="57" transform="rotate(0 98 164)"/>
+    <ellipse cx="98" cy="164" rx="11.7" ry="57" transform="rotate(11 98 164)"/>
+    <ellipse cx="98" cy="164" rx="14.4" ry="57" transform="rotate(22 98 164)"/>
+    <ellipse cx="98" cy="164" rx="17.1" ry="57" transform="rotate(33 98 164)"/>
+    <ellipse cx="98" cy="164" rx="19.8" ry="57" transform="rotate(44 98 164)"/>
+    <ellipse cx="98" cy="164" rx="22.5" ry="57" transform="rotate(55 98 164)"/>
+    <ellipse cx="98" cy="164" rx="25.200000000000003" ry="57" transform="rotate(66 98 164)"/>
+    <ellipse cx="98" cy="164" rx="27.900000000000002" ry="57" transform="rotate(77 98 164)"/>
+    <ellipse cx="98" cy="164" rx="30.6" ry="57" transform="rotate(88 98 164)"/>
+    <ellipse cx="98" cy="164" rx="33.3" ry="57" transform="rotate(99 98 164)"/>
+    <ellipse cx="98" cy="164" rx="36" ry="57" transform="rotate(110 98 164)"/>
+    <ellipse cx="98" cy="164" rx="38.7" ry="57" transform="rotate(121 98 164)"/>
+    <ellipse cx="98" cy="164" rx="41.400000000000006" ry="57" transform="rotate(132 98 164)"/>
+    <ellipse cx="98" cy="164" rx="44.1" ry="57" transform="rotate(143 98 164)"/>
+    <ellipse cx="98" cy="164" rx="46.800000000000004" ry="57" transform="rotate(154 98 164)"/>
+    <ellipse cx="98" cy="164" rx="49.5" ry="57" transform="rotate(165 98 164)"/>
+    </g>
+  </g>
+</svg>

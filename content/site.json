@@ -1,22 +1,21 @@
 {
   "profile": {
     "name": "Minnn",
-    "identity": "西安交通大学 · 应用统计专业硕士",
+    "identity": "西安交通大学 · 应用统计硕士在读",
     "about": [
-      "我是 Minnn，西安交通大学应用统计专业硕士。我关注统计方法、数据分析与 AI 工具实践，正在学习如何将方法和工具用于具体问题。",
-      "目前的公开实践包括 LangChain / RAG 教程整理与复现、B 站视频转 Agent Runbook 工具，以及 AI 编程终端工作台 BulletFarm。相关项目与学习资料的来源、实现范围见下方链接。",
-      "我将学习资料、配置步骤与运行过程整理成可回看的记录。欢迎通过 GitHub 或小红书交流统计学习与工具实践。"
+      "我做 AI 工具，也研究怎么评测 Agent。为了能从几百个健身视频里找回一句动作讲解，我做了训典。",
+      "平时喜欢把复杂的技术流程画成可以点开、一步步看的交互图。"
     ],
     "email": null,
-    "photo": "assets/avatar.png",
-    "photoAlt": "Minnn 的公开 GitHub 头像（人物拼贴图，非本人照片）",
-    "photoCaption": "GitHub 头像"
+    "photo": "assets/desk.svg",
+    "photoAlt": "一只趴在复古电脑上打盹的橘猫",
+    "photoCaption": null
   },
   "site": {
     "url": "https://lsh33lxm.github.io/",
-    "title": "Minnn · 应用统计与 AI 实践",
-    "description": "西安交通大学应用统计专业硕士 Minnn 的个人主页：关注方向、LangChain / RAG 学习资料、Agent 工具实践与公开学习记录。",
-    "updated": "2026-10-14"
+    "title": "Minnn · 项目与学习专栏",
+    "description": "我是 Minnn，在西安交通大学读应用统计硕士。这里收录了我做的 AI 工具、交互式电子书和学习笔记。",
+    "updated": "2026-12-17"
   },
   "links": {
     "github": "https://github.com/lsh33lxm",
@@ -25,47 +24,38 @@
   },
   "projects": [
     {
-      "title": "让视频教程变成可执行的步骤",
-      "name": "Bilibili → Agent Runbook",
-      "kind": "工具项目",
-      "description": "看完教程之后，如何把操作过程交给 Agent？这个本地工具串起视频下载、压缩和多模态解析，输出 Runbook、Codex Prompt 与 Hermes Agent Runbook。",
-      "contribution": "公开实现：本地网页配置、连接测试、任务进度与日志、Markdown 预览及下载。模型输出仍需要人工核对。",
-      "url": "https://github.com/lsh33lxm/bilibili-video-to-agent-runbook",
-      "readme": "https://github.com/lsh33lxm/bilibili-video-to-agent-runbook/blob/main/README.md",
-      "source": "公开仓库 README 与代码目录；非 fork。个人分工尚未补充。"
+      "name": "训典",
+      "title": "健身视频知识库",
+      "kind": "在线产品",
+      "description": "输入训练问题，搜索视频里的相关讲解，直接跳到教练示范动作的那一刻。",
+      "url": "https://fitness.maxminnn.cn/",
+      "source": "训典公开首页及产品介绍",
+      "image": "assets/fitness.webp",
+      "alt": "训典首页的力量训练插画和动作库入口"
     },
     {
-      "title": "把 LangChain 与 RAG 学习串起来",
-      "name": "LangChain / RAG",
-      "kind": "资料整理 · 教程复现",
-      "description": "分散在不同教程里的示例不容易对照学习。这个仓库按来源整理三套资料，保留可逐步运行的 Notebook，以及已有输出的对照版本。",
-      "contribution": "整理范围：教程来源、主 Notebook 依赖和学习顺序。示例来自公开教程，来源见仓库 README。",
-      "url": "https://github.com/lsh33lxm/Langchain",
-      "readme": "https://github.com/lsh33lxm/Langchain/blob/main/README.md",
-      "source": "公开 README 明确列出 QunBB、B 站与黑马教程来源；非 fork，但不属于原创算法成果。"
+      "name": "观复",
+      "title": "求职工作台",
+      "kind": "桌面应用",
+      "description": "对照岗位要求整理项目证据，逐条审核简历修改，保留每一版。",
+      "url": "https://github.com/lsh33lxm/career_agent_harness",
+      "source": "项目 README 的公开演示图",
+      "image": "assets/career.webp",
+      "alt": "观复的今日任务、待确认事项和本周回顾"
     },
     {
-      "title": "给 AI 编程工具一个桌面工作台",
       "name": "BulletFarm",
-      "kind": "工具项目",
-      "description": "同时使用多个 AI 编程终端时，窗口与配置容易散落。BulletFarm 将 Agent 终端、工作区、供应商配置和用量看板放到一个桌面应用里。",
-      "contribution": "公开实现：多终端管理、工作区持久化、配置切换，以及 Skills / Prompts / MCP 的集中管理。当前以 Windows 为主。",
+      "title": "AI 编程终端",
+      "kind": "开发工具",
+      "description": "在一个窗口里同时运行 Claude Code、Codex 等编程工具，按模型查看用量和费用。",
       "url": "https://github.com/lsh33lxm/BulletFarm",
-      "readme": "https://github.com/lsh33lxm/BulletFarm/blob/main/README.md",
-      "source": "公开 README 与源码；非 fork。未据此推断独立开发或个人贡献比例。"
-    },
-    {
-      "title": "为学习过程留一份可查的记录",
-      "name": "minnn-learning-notes",
-      "kind": "学习记录 · 资料归档",
-      "description": "把工具配置与 AI 学习过程按日期存下来。资料库包含安装配置、Skills、Hooks 等主题的 PDF 与配套脚本，方便回看具体步骤。",
-      "contribution": "归档范围：日期目录、PDF 学习材料与部分工具脚本。各材料的原创或整理属性需逐项确认，不将整个资料库视作原创成果。",
-      "url": "https://github.com/lsh33lxm/minnn-learning-notes",
-      "source": "公开 Git 树核实；仓库暂无根目录 README。"
+      "source": "公开仓库 docs/screenshots/usage.png 看板截图",
+      "image": "assets/usage.webp",
+      "alt": "BulletFarm 的用量趋势与模型费用明细"
     }
   ],
   "writing": {
-    "intro": "公开资料库中的学习记录与归档材料，按日期列出；日期来自文件名和目录。",
+    "intro": "",
     "items": [
       {
         "title": "未来的教程不是给人看的，而是给 Agent 执行的",
@@ -89,20 +79,63 @@
     "xiaohongshuItems": []
   },
   "updates": [],
-  "interests": [
-    { "title": "统计与数据", "description": "关注方法的假设、结果的解释，以及不确定性如何影响判断。", "status": "关注" },
-    { "title": "检索与 Agent", "description": "从教程复现出发，理解 RAG 与 Agent 工作流如何落到具体问题。", "status": "学习与实践" },
-    { "title": "可复现的学习", "description": "保留资料来源、配置步骤与运行输出，让笔记能被再次使用。", "status": "持续记录" }
+  "interests": [],
+  "more": [
+    {
+      "name": "Bilibili → Agent Runbook",
+      "url": "https://github.com/lsh33lxm/bilibili-video-to-agent-runbook",
+      "label": "把视频教程整理成 Agent 可执行的步骤"
+    },
+    {
+      "name": "LangChain / RAG",
+      "url": "https://github.com/lsh33lxm/Langchain",
+      "label": "按学习顺序整理的教程与 Notebook"
+    },
+    {
+      "name": "Agent Desk",
+      "url": "https://github.com/lsh33lxm/agent-desk",
+      "label": "从飞书向本地 Codex 派单并接收结果"
+    }
   ],
-  "verification": {
-    "checkedAt": "2026-10-14",
-    "identitySource": "用户提供：西安交通大学应用统计专业硕士",
-    "nicknameSource": "用户本轮明确指定展示名 Minnn",
-    "avatarSource": "GitHub API /users/lsh33lxm 的公开 avatar_url，保存至 assets/avatar.png；人物拼贴图，非本人照片",
-    "repositorySource": "GitHub 公开仓库列表、README 与 Git 树",
-    "writingDateSource": "日期来自仓库目录与文件名，并非额外核实的发表日期",
-    "xiaohongshu": "主页 URL 由用户提供；访问仅取得页面壳，未核实笔记内容",
-    "forksExcluded": ["magic-resume", "claude-code"],
-    "pending": ["本人照片（可选，当前使用公开 GitHub 头像）", "公开联系邮箱（可选）", "个人项目分工与贡献", "自我介绍与关注方向文案确认", "统计学习与项目复盘文章", "小红书单篇标题及稳定链接", "归档材料的作者与来源"]
-  }
+  "books": [
+    {
+      "id": "claude",
+      "title": "Claude Code 源码走读",
+      "subject": "Agent 工程",
+      "summary": "输入一条指令后，Claude Code 怎样挑选工具、请求权限、记住上次的对话？沿着请求流程，点开对应的源码。",
+      "url": "https://lsh33lxm.github.io/minnn-learning-notes/",
+      "download": "https://github.com/lsh33lxm/minnn-learning-notes/releases/download/learn-claude-code-2026-12-17/learn-claude-code.zip",
+      "format": "ZIP · 含源码",
+      "chapters": [
+        "请求全景",
+        "启动与配置",
+        "队列与主循环",
+        "API 与流式重试",
+        "工具并发与权限",
+        "Edit 与 Bash",
+        "上下文压缩",
+        "会话恢复",
+        "Skill、Hook 与 MCP",
+        "多 Agent 与记忆"
+      ]
+    },
+    {
+      "id": "network",
+      "title": "计算机网络交互全解",
+      "subject": "计算机基础",
+      "summary": "在浏览器里输入一个网址，数据包会经过哪里？跟随一次请求，逐步拆开 DNS 查询、TCP 握手和 HTTPS 连接。",
+      "url": "books/network/index.html",
+      "download": "books/network/index.html",
+      "format": "HTML · 单文件",
+      "chapters": [
+        "访问 URL 全链路",
+        "分层与封装",
+        "HTTP 与 DNS",
+        "TCP 与 UDP",
+        "IP、路由与 NAT",
+        "HTTPS 与 TLS",
+        "CDN、负载均衡与 QUIC"
+      ]
+    }
+  ]
 }

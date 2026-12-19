@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 240">
+  <rect width="180" height="240" fill="#b44828"/>
+  <path d="M0 0h9v240H0z" opacity=".17"/><path d="M11 0v240" stroke="#fff" opacity=".3"/>
+  <g fill="#fff5d9" font-family="Arial,Microsoft YaHei,sans-serif">
+    <text x="24" y="29" font-size="8" letter-spacing="1.6">MINNN / VOL. 01</text>
+    <text x="23" y="63" font-size="22" font-weight="700">Claude Code</text>
+    <text x="24" y="85" font-size="15" font-weight="600" letter-spacing="1.6">源码走读</text>
+    <g fill="none" stroke="#ffcf88" stroke-width="1.4">
+    <rect x="27" y="110" width="78" height="70" rx="12" transform="rotate(0 96 164)"/>
+    <rect x="30.6" y="112.6" width="78" height="70" rx="12" transform="rotate(3.6 96 164)"/>
+    <rect x="34.2" y="115.2" width="78" height="70" rx="12" transform="rotate(7.2 96 164)"/>
+    <rect x="37.8" y="117.8" width="78" height="70" rx="12" transform="rotate(10.8 96 164)"/>
+    <rect x="41.4" y="120.4" width="78" height="70" rx="12" transform="rotate(14.4 96 164)"/>
+    <rect x="45" y="123" width="78" height="70" rx="12" transform="rotate(18 96 164)"/>
+    <rect x="48.6" y="125.6" width="78" height="70" rx="12" transform="rotate(21.6 96 164)"/>
+    <rect x="52.2" y="128.2" width="78" height="70" rx="12" transform="rotate(25.2 96 164)"/>
+    <rect x="55.8" y="130.8" width="78" height="70" rx="12" transform="rotate(28.8 96 164)"/>
+    <rect x="59.4" y="133.4" width="78" height="70" rx="12" transform="rotate(32.4 96 164)"/>
+    <rect x="63" y="136" width="78" height="70" rx="12" transform="rotate(36 96 164)"/>
+    <rect x="66.6" y="138.6" width="78" height="70" rx="12" transform="rotate(39.6 96 164)"/>
+    <rect x="70.2" y="141.2" width="78" height="70" rx="12" transform="rotate(43.2 96 164)"/>
+    <rect x="73.80000000000001" y="143.8" width="78" height="70" rx="12" transform="rotate(46.800000000000004 96 164)"/>
+    <rect x="77.4" y="146.4" width="78" height="70" rx="12" transform="rotate(50.4 96 164)"/>
+    <rect x="81" y="149" width="78" height="70" rx="12" transform="rotate(54 96 164)"/>
+    </g>
+  </g>
+</svg>
