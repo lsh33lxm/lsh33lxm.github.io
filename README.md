@@ -44,5 +44,6 @@ node scripts/check-browser.cjs
 ## 截图来源
 
 - [训典](https://fitness.maxminnn.cn/) 的公开产品首页。
+- [走点](https://steps.maxminnn.cn/) 的公开登录页。
 - [观复](https://github.com/lsh33lxm/career_agent_harness) 的 README 演示工作台。
 - [BulletFarm](https://github.com/lsh33lxm/BulletFarm/blob/main/docs/screenshots/usage.png) 的用量看板局部。

@@ -34,6 +34,16 @@
       "alt": "训典首页的力量训练插画和动作库入口"
     },
     {
+      "name": "走点",
+      "title": "步数定时工具",
+      "kind": "在线产品",
+      "description": "提前设好步数和执行时间，走点就会按计划自动更新步数。",
+      "url": "https://steps.maxminnn.cn/",
+      "source": "走点公开登录页",
+      "image": "assets/steps.webp",
+      "alt": "走点登录页，左侧是「今天，走点吧。」标语"
+    },
+    {
       "name": "观复",
       "title": "求职工作台",
       "kind": "桌面应用",

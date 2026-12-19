@@ -27,6 +27,11 @@ async function main() {
       assert.equal(await page.locator('h1').count(), 1);
       assert.equal(await page.locator('h1 em').textContent(), content.profile.name);
       assert.equal(await page.locator('article.project').count(), projectCount);
+      const cards = page.locator('article.project > a');
+      assert.deepEqual(await cards.evaluateAll(links => links.map(a => a.href)), content.projects.map(p => new URL(p.url).href));
+      const columns = width > 1140 ? 4 : width > 760 ? 2 : 1;
+      const rows = await cards.evaluateAll(links => new Set(links.map(a => a.offsetTop)).size);
+      assert.equal(rows, Math.ceil(projectCount / columns), `${width}px 项目排布异常`);
       assert(await overflowCheck(page), `${width}px 页面横向溢出`);
       assert.equal(await page.locator('#updates').count(), content.updates.length ? 1 : 0);
       assert.equal(await page.locator('.profile img').count(), content.profile.photo ? 1 : 0);
